@@ -1,4 +1,4 @@
-#![no_std]
+﻿#![no_std]
 
 pub mod deadlock;
 pub mod errors;
@@ -371,3 +371,6 @@ mod test_orchestrator;
 
 #[cfg(test)]
 mod test_gas_benchmarks;
+
+#[cfg(test)]
+mod test_workflow_transitions;
